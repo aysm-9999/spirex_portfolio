@@ -1,0 +1,756 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Aysmita Manna | Portfolio</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" />
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background: #f5f7fb;
+            color: #333;
+        }
+
+        /* NAVBAR */
+
+
+
+
+        .logo {
+
+            font-size: 34px;
+            font-weight: 700;
+            color: white;
+
+        }
+
+        nav ul {
+
+            display: flex;
+            gap: 35px;
+            list-style: none;
+
+        }
+
+        nav ul li a {
+
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+            transition: .3s;
+
+        }
+
+        nav ul li a:hover {
+
+            color: #ffd166;
+
+        }
+
+        /* HERO */
+
+        .hero {
+
+            height: 100vh;
+            display: flex;
+            background: url("https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1920&q=80");
+            justify-content: center;
+            align-items: center;
+            position: relative;
+
+        }
+
+        .hero::before {
+
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: rgba(0, 0, 0, .45);
+
+        }
+
+        .hero-content {
+
+            position: relative;
+            background: rgba(0, 0, 0, .45);
+            backdrop-filter: blur(10px);
+            padding: 45px 60px;
+            border-radius: 18px;
+            text-align: center;
+            color: white;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, .35);
+
+        }
+
+        .hero-content h1 {
+
+            font-size: 56px;
+            margin-bottom: 15px;
+
+        }
+
+        .hero-content h2 {
+
+            font-weight: 400;
+            margin-bottom: 15px;
+
+        }
+
+        .hero-content p {
+
+            font-size: 17px;
+            margin-bottom: 25px;
+
+        }
+
+        .hero-content button {
+
+            padding: 14px 40px;
+            border: none;
+            border-radius: 8px;
+            background: #f59e0b;
+            color: white;
+            font-size: 16px;
+            cursor: pointer;
+            transition: .3s;
+
+        }
+
+        .hero-content button:hover {
+
+            background: #d97706;
+            transform: translateY(-3px);
+
+        }
+
+        /* FLOATING CARD */
+
+        .info-card {
+
+            width: 78%;
+            background: white;
+            margin: -70px auto 60px;
+            border-radius: 18px;
+            padding: 35px;
+            box-shadow: 0 15px 40px rgba(0, 0, 0, .15);
+            position: relative;
+            z-index: 10;
+
+        }
+
+        .info-card h2 {
+
+            text-align: center;
+            color: #1e3a66;
+            margin-bottom: 25px;
+            font-size: 36px;
+
+        }
+
+        .grid {
+
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+
+        }
+
+        .box {
+
+            background: #f8fafc;
+            padding: 22px;
+            border-radius: 12px;
+            text-align: center;
+            transition: .3s;
+            border: 1px solid #e5e7eb;
+
+        }
+
+        .box:hover {
+
+            transform: translateY(-6px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, .12);
+
+        }
+
+        .box i {
+
+            font-size: 34px;
+            color: #1e3a66;
+            margin-bottom: 15px;
+
+        }
+
+        .box h3 {
+
+            margin-bottom: 10px;
+
+        }
+
+        .box p {
+
+            font-size: 14px;
+            line-height: 1.6;
+
+        }
+
+        /* SECTION */
+
+        section {
+
+            padding: 80px 10%;
+
+        }
+
+        .title {
+
+            text-align: center;
+            font-size: 38px;
+            color: #1e3a66;
+            margin-bottom: 50px;
+
+        }
+
+        /* SKILLS */
+
+        .skills {
+
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 18px;
+
+        }
+
+        .skill {
+
+            background: #1e3a66;
+            color: white;
+            padding: 14px 28px;
+            border-radius: 40px;
+            font-weight: 500;
+            transition: .3s;
+
+        }
+
+        .skill:hover {
+
+            background: #f59e0b;
+            transform: scale(1.05);
+
+        }
+
+        /* EXPERIENCE */
+
+        .cards {
+
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 25px;
+
+        }
+
+        .card {
+
+            background: white;
+            padding: 28px;
+            border-radius: 18px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, .08);
+            transition: .3s;
+
+        }
+
+        .card:hover {
+
+            transform: translateY(-8px);
+
+        }
+
+        .card h3 {
+
+            color: #1e3a66;
+            margin-bottom: 10px;
+
+        }
+
+        .card h4 {
+
+            margin-bottom: 15px;
+            color: #777;
+
+        }
+
+        .card p {
+
+            line-height: 1.8;
+
+        }
+
+        @media(max-width:900px) {
+
+            nav {
+
+                padding: 18px 25px;
+
+            }
+
+            nav ul {
+
+                display: none;
+
+            }
+
+            .hero-content {
+
+                width: 90%;
+                padding: 35px;
+
+            }
+
+            .hero-content h1 {
+
+                font-size: 38px;
+
+            }
+
+            .grid {
+
+                grid-template-columns: 1fr;
+
+            }
+
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+
+
+
+    <!-- HERO -->
+
+    <section class="hero">
+
+        <div class="hero-content">
+
+            <h1>Aysmita Manna</h1>
+
+            <h2>Frontend Developer</h2>
+
+            <p>
+
+                Creating beautiful, responsive and user-friendly websites with modern web technologies.
+
+            </p>
+
+            <button onclick="document.getElementById('about').scrollIntoView({behavior:'smooth'})">
+
+                Explore Portfolio
+
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- FLOATING CARD -->
+
+    <div class="info-card" id="about">
+
+        <h2>About Me</h2>
+
+        <div class="grid">
+
+            <div class="box">
+
+                <i class="fas fa-user"></i>
+
+                <h3>Name</h3>
+
+                <p>Aysmita Manna</p>
+
+            </div>
+
+            <div class="box">
+
+                <i class="fas fa-graduation-cap"></i>
+
+                <h3>Education</h3>
+
+                <p>B.Tech IT<br>Kalyani Government Engineering College</p>
+
+            </div>
+
+            <div class="box">
+
+                <i class="fas fa-laptop-code"></i>
+
+                <h3>Experience</h3>
+
+                <p>Frontend Developer Intern<br>SpireX Foundation</p>
+
+            </div>
+
+            <div class="box">
+
+                <i class="fas fa-map-marker-alt"></i>
+
+                <h3>Location</h3>
+
+                <p>West Bengal, India</p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- SKILLS -->
+
+    <section id="skills">
+
+        <h2 class="title">
+
+            Technical Skills
+
+        </h2>
+
+        <div class="skills">
+
+            <div class="skill">HTML5</div>
+
+            <div class="skill">CSS3</div>
+
+            <div class="skill">JavaScript</div>
+
+            <div class="skill">React.js</div>
+
+            <div class="skill">Next.js</div>
+
+            <div class="skill">Tailwind CSS</div>
+
+            <div class="skill">Git</div>
+
+            <div class="skill">GitHub</div>
+
+            <div class="skill">Responsive Design</div>
+
+            <div class="skill">UI/UX</div>
+
+            <div class="skill">VS Code</div>
+
+            <div class="skill">Netlify</div>
+
+        </div>
+
+    </section>
+
+    <!-- EXPERIENCE -->
+
+    <section id="experience">
+
+        <h2 class="title">
+
+            Experience
+
+        </h2>
+
+        <div class="cards">
+
+            <div class="card">
+
+                <h3>Frontend Developer Intern</h3>
+
+                <h4>SpireX Foundation</h4>
+
+                <p>
+
+                    ✔ Built responsive websites using HTML, CSS and JavaScript.
+
+                    <br><br>
+
+                    ✔ Worked on AI-generated website projects.
+
+                    <br><br>
+
+                    ✔ Learned GitHub workflow and project deployment.
+
+                    <br><br>
+
+                    ✔ Improved UI/UX and frontend development skills.
+
+                </p>
+
+            </div>
+
+            <div class="card">
+
+                <h3>Learning Journey</h3>
+
+                <h4>2025 - Present</h4>
+
+                <p>
+
+                    Constantly improving my skills in React, Next.js, Tailwind CSS and modern frontend development by
+                    building real-world projects.
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- PROJECTS -->
+
+    <section id="projects">
+
+        <h2 class="title">
+
+            Featured Projects
+
+        </h2>
+
+        <div class="cards">
+
+            <div class="card">
+
+                <h3>🏨 Royal Stay</h3>
+
+                <p>
+
+                    A responsive hotel booking website with modern UI built using HTML, CSS and JavaScript.
+
+                </p>
+
+            </div>
+
+            <div class="card">
+
+                <h3>🌐 Portfolio Website</h3>
+
+                <p>
+
+                    Designed and developed a personal portfolio website showcasing my projects, skills and experience.
+
+                </p>
+
+            </div>
+
+            <div class="card">
+
+                <h3>📱 Responsive Landing Pages</h3>
+
+                <p>
+
+                    Created attractive landing pages with animations and responsive layouts.
+
+                </p>
+
+            </div>
+
+            <div class="card">
+
+                <h3>⚛ React Projects</h3>
+
+                <p>
+
+                    Built interactive web applications using React.js and Tailwind CSS.
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+    <!-- CONTACT -->
+
+    <section id="contact">
+
+        <h2 class="title">
+
+            Contact Me
+
+        </h2>
+
+        <div class="cards">
+
+            <div class="card" style="text-align:center;">
+
+                <h3>Let's Connect 🚀</h3>
+
+                <p style="margin:20px 0;">
+
+                    I'm always open to internships, collaborations and exciting frontend development opportunities.
+
+                </p>
+
+                <div style="display:flex;justify-content:center;gap:20px;flex-wrap:wrap;margin-top:20px;">
+
+                    <a href="mailto:ayasmitamanna1462gmail.com" class="contact-btn">
+                        <i class="fas fa-envelope"></i> Email
+                    </a>
+
+                    <a href="https://github.com/aysm-9999" target="_blank" class="contact-btn">
+                        <i class="fab fa-github"></i> GitHub
+                    </a>
+
+                    <a href="https://www.linkedin.com/in/aysmita-manna-997b65382?utm_source=share_via&utm_content=profile&utm_medium=member_android"
+                        target="_blank" class="contact-btn">
+                        <i class="fab fa-linkedin"></i> LinkedIn
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <p>
+
+            © 2026 Aysmita Manna • Frontend Developer • Built with HTML, CSS & JavaScript
+
+        </p>
+
+    </footer>
+
+    <style>
+        .contact-btn {
+
+            text-decoration: none;
+            background: #1e3a66;
+            color: white;
+            padding: 14px 25px;
+            border-radius: 8px;
+            transition: .3s;
+            font-weight: 500;
+
+        }
+
+        .contact-btn:hover {
+
+            background: #f59e0b;
+            transform: translateY(-5px);
+
+        }
+
+        footer {
+
+            background: #1e3a66;
+            padding: 30px;
+            text-align: center;
+            color: white;
+            margin-top: 50px;
+
+        }
+
+        .hidden {
+
+            opacity: 0;
+            transform: translateY(60px);
+            transition: 1s;
+
+        }
+
+        .show {
+
+            opacity: 1;
+            transform: translateY(0);
+
+        }
+    </style>
+
+    <script>
+
+        /* Scroll Animation */
+
+        const observer = new IntersectionObserver((entries) => {
+
+            entries.forEach(entry => {
+
+                if (entry.isIntersecting) {
+
+                    entry.target.classList.add("show");
+
+                }
+
+            });
+
+        }, { threshold: .2 });
+
+        document.querySelectorAll("section,.info-card,.card").forEach(el => {
+
+            el.classList.add("hidden");
+            observer.observe(el);
+
+        });
+
+        /* Navbar Background */
+
+        window.addEventListener("scroll", () => {
+
+            const nav = document.querySelector("nav");
+
+            if (window.scrollY > 80) {
+
+                nav.style.background = "#163155";
+                nav.style.boxShadow = "0 5px 20px rgba(0,0,0,.25)";
+
+            } else {
+
+                nav.style.background = "#1e3a66";
+                nav.style.boxShadow = "none";
+
+            }
+
+        });
+
+        /* Hero Button */
+
+        document.querySelector("button").addEventListener("click", () => {
+
+            document.getElementById("about").scrollIntoView({
+
+                behavior: "smooth"
+
+            });
+
+        });
+
+    </script>
+
+</body>
+
+</html>
